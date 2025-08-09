@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publications | Sayoni Mandal</title>
+    <link rel="icon" href="assets/favicon.png" type="image/x-icon">
+    <!-- Links (Same as other pages) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; opacity: 0; transition: opacity 1s ease-in-out; }
+        .loaded body { opacity: 1; }
+        #loader { transition: opacity 0.5s ease-out; }
+        .nav-active { color: #6d28d9; font-weight: 600; border-bottom: 2px solid #6d28d9; }
+        /* Add custom animation delays */
+        .delay-100ms { animation-delay: 100ms; }
+        .delay-200ms { animation-delay: 200ms; }
+        .delay-300ms { animation-delay: 300ms; }
+        .delay-400ms { animation-delay: 400ms; }
+        .delay-500ms { animation-delay: 500ms; }
+    </style>
+</head>
+<body class="bg-slate-50">
+
+    <!-- Loading Screen -->
+    <div id="loader" class="fixed inset-0 bg-white z-[100] flex justify-center items-center">
+        <div class="w-16 h-16 border-4 border-dashed rounded-full animate-spin border-purple-600"></div>
+    </div>
+    
+    <!-- Header -->
+    <header class="bg-white/80 backdrop-blur-md shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2"><img src="assets/logo.png" alt="Logo" class="h-10 w-10"><span class="hidden sm:block text-xl font-bold text-purple-700">Sayoni Mandal</span></a>
+            <div class="hidden md:flex items-center space-x-8" id="nav-menu">
+                <a href="index.html" class="hover:text-purple-700 py-2 transition-colors">Home</a>
+                <a href="education.html" class="hover:text-purple-700 py-2 transition-colors">Education</a>
+                <a href="experience.html" class="hover:text-purple-700 py-2 transition-colors">Experience</a>
+                <a href="projects.html" class="hover:text-purple-700 py-2 transition-colors">Projects</a>
+                <a href="achievements.html" class="hover:text-purple-700 py-2 transition-colors">Achievements</a>
+                <a href="publications.html" class="nav-active py-2">Publications</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden"><i class="material-icons text-3xl">menu</i></button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <a href="index.html" class="block py-2 px-6 text-sm hover:bg-slate-100">Home</a>
+            <a href="education.html" class="block py-2 px-6 text-sm hover:bg-slate-100">Education</a>
+            <a href="experience.html" class="block py-2 px-6 text-sm hover:bg-slate-100">Experience</a>
+            <a href="projects.html" class="block py-2 px-6 text-sm hover:bg-slate-100">Projects</a>
+            <a href="achievements.html" class="block py-2 px-6 text-sm hover:bg-slate-100">Achievements</a>
+            <a href="publications.html" class="block py-2 px-6 text-sm font-semibold text-purple-700 bg-purple-50">Publications</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-16">
+        <section id="publications" class="animate__animated animate__fadeIn">
+            <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-2">Publications & Patents</h2>
+            <p class="text-slate-600 mb-12">My contributions to academic research and intellectual property.</p>
+
+            <div class="space-y-12">
+                <!-- Journals -->
+                <div>
+                    <h3 class="flex items-center gap-3 text-2xl font-semibold text-slate-800 border-l-4 border-purple-600 pl-4 mb-6">
+                        <i class="material-icons text-3xl text-purple-600">article</i>
+                        Journal Articles
+                    </h3>
+                    <div class="space-y-6">
+                        <div class="bg-white p-6 rounded-lg shadow-md flex items-start gap-5 animate__animated animate__fadeInUp delay-100ms">
+                            <i class="material-icons text-2xl text-purple-500 mt-1">auto_stories</i>
+                            <p class="text-slate-600 flex-1">Das, N., Sarkar, D., Sau, S., Ali, A., <b class="text-slate-800">Mandal, S.</b>, Das, S., Ray, P.P., Hoque, N.A. (2024). <strong class="text-purple-800">Biomimetic Micromotif Integrated, Droplet-driven Hydrophobic Triboelectric Sensor...</strong> Materials Today Energy, vol. In press, Jan. 2025.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-md flex items-start gap-5 animate__animated animate__fadeInUp delay-200ms">
+                            <i class="material-icons text-2xl text-purple-500 mt-1">auto_stories</i>
+                            <p class="text-slate-600 flex-1">Ali, A., Das, B., Sk, S., Sarkar, S., Ray, C., Paul, A., Pal, A., Karmakar, S., <b class="text-slate-800">Mandal, S.</b>, (2024). <strong class="text-purple-800">Ego-SLD: A Video Dataset of Egocentric Action Recognition for Bengali Sign Language Detection.</strong> Communicated to Small, Elsevier.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Conference Papers -->
+                 <div>
+                    <h3 class="flex items-center gap-3 text-2xl font-semibold text-slate-800 border-l-4 border-teal-600 pl-4 mb-6">
+                        <i class="material-icons text-3xl text-teal-600">mic</i>
+                        Conference Papers
+                    </h3>
+                    <div class="space-y-6">
+                         <div class="bg-white p-6 rounded-lg shadow-md flex items-start gap-5 animate__animated animate__fadeInUp delay-300ms">
+                            <i class="material-icons text-2xl text-teal-500 mt-1">groups</i>
+                            <p class="text-slate-600 flex-1">Ali, A. et al. <strong class="text-teal-800">ICPR 2024 Competition on VISual Tracking in Adverse Conditions (VISTAC)</strong>, accepted in ICPR 2024, Summary section by <b class="text-slate-800">Mandal, S.</b>, Paul, A.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Patents -->
+                <div>
+                    <h3 class="flex items-center gap-3 text-2xl font-semibold text-slate-800 border-l-4 border-amber-600 pl-4 mb-6">
+                        <i class="material-icons text-3xl text-amber-600">lightbulb</i>
+                        Patents
+                    </h3>
+                     <div class="space-y-6">
+                        <div class="bg-white p-6 rounded-lg shadow-md flex items-start gap-5 animate__animated animate__fadeInUp delay-400ms">
+                            <i class="material-icons text-2xl text-amber-500 mt-1">gavel</i>
+                            <p class="text-slate-600 flex-1">Ali, A., Sk, S., Das, B., ... <b class="text-slate-800">Mandal, S.</b>, et al. (2024). <strong class="text-amber-800">A Real-time Sign Language Translator Device.</strong> The Indian Patent Office Journal No. 08/2, Vol. 08, No. 2, February, pp. 19341, India.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-md flex items-start gap-5 animate__animated animate__fadeInUp delay-500ms">
+                             <i class="material-icons text-2xl text-amber-500 mt-1">gavel</i>
+                             <p class="text-slate-600 flex-1">Ali, A., <b class="text-slate-800">Mandal, S.</b>, Sardar, T., S., Sinha Chaudhuri (2024). <strong class="text-amber-800">Weed Detection and Removal Rover for Precision Agriculture.</strong> The Indian Patent Office Journal No. 08/2, Vol. 25, No. 2, June, pp. 55719, India.</p>
+                        </div>
+                         <div class="bg-white p-6 rounded-lg shadow-md flex items-start gap-5 animate__animated animate__fadeInUp delay-[600ms]">
+                             <i class="material-icons text-2xl text-amber-500 mt-1">gavel</i>
+                             <p class="text-slate-600 flex-1">Das, B., <b class="text-slate-800">Mandal, S.</b>, Acharjee, S., Ali, A., et al. (2025). <strong class="text-amber-800">AI-Driven Encryption and Decryption System for Securing Multimedia Data.</strong> The Indian Patent Office Journal No., Vol., No., June, pp., India.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer & Script -->
+    <footer class="text-center py-6 mt-16 bg-slate-800 text-slate-300">
+        <p>&copy; 2025 Sayoni Mandal. All Rights Reserved.</p>
+    </footer>
+    <script>
+        window.addEventListener('load',function(){const e=document.getElementById("loader");e.style.opacity="0",setTimeout(()=>{e.style.display="none"},500),document.documentElement.classList.add("loaded")}),document.addEventListener("DOMContentLoaded",function(){const e=document.getElementById("mobile-menu-button"),t=document.getElementById("mobile-menu");e&&e.addEventListener("click",()=>{t.classList.toggle("hidden")})});
+    </script>
+</body>
+</html>
